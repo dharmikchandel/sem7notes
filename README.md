@@ -40,6 +40,7 @@ Instead of relying solely on static PDFs, these notes are designed to provide a 
 | Module 3 | Code Control | [**Open Notes ↗**](https://dharmikchandel.github.io/sem7notes/devops/DevOps_Module3_Code_Control.html) |
 | Module 4 | Build & Test | [**Open Notes ↗**](https://dharmikchandel.github.io/sem7notes/devops/DevOps_Module4_Build_and_Test.html) |
 | Module 3 | Deploy & Monitor | [**Open Notes ↗**](https://dharmikchandel.github.io/sem7notes/devops/DevOps_Module5_Deploy_and_Monitor.html) |
+| PYQ  | Analysing PYQ Weightage & more | [**Open Notes ↗**](https://dharmikchandel.github.io/sem7notes/devops/DevOps_previous_year_question_bank.html) |
 
 ### Honours (MARE)
 
