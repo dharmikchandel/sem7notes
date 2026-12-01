@@ -48,6 +48,7 @@ Instead of relying solely on static PDFs, these notes are designed to provide a 
 |:---:|---|:---:|
 | Module 1 | Intro & Reverse Engg | [**Open Notes ↗**](https://dharmikchandel.github.io/sem7notes/honours/Module_1_Theory_Answers.html) |
 | Module 2 | Malware Analysis | [**Open Notes ↗**](https://dharmikchandel.github.io/sem7notes/honours/Module_2_Theory_Answers.html) |
+| Module 3, 4, 5 | Analysis & Defense | [**Open Notes ↗**](https://dharmikchandel.github.io/sem7notes/honours/Malware_Analysis_Modules_3_4_5.html) |
 
 ## 📋 University Syllabus
 
